@@ -1,0 +1,115 @@
+.h {
+  background-color: wheat;
+  text-align: center;
+  border: 1px solid;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+}
+
+.menu {
+  background-color: gray;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid;
+  padding: 10px;
+}
+
+.menu-item {
+  position: relative;
+}
+
+.menu a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: white;
+}
+
+.ab:hover {
+  background-color: white;
+}
+
+.ab {
+  background-color: skyblue;
+  text-align: center;
+  border: 1px solid;
+  padding: 15px;
+}
+
+.d {
+  background-color: maroon;
+}
+
+.i {
+  background-color: blue;
+  color: white;
+  padding: 5px 10px;
+}
+
+.o {
+  background-color: chocolate;
+  text-align: center;
+  padding: 10px;
+}
+
+.z {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg/1280px-Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg");
+  background-repeat: repeat-x;
+  background-position: center;
+  border: 1px solid;
+}
+
+.menu-item:hover .sub {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  background-color: white;
+}
+
+.sub {
+  display: none;
+}
+
+.menu-item:hover .mem {
+  display: flex;
+}
+
+.mem {
+  display: none;
+}
+
+.menu-item:hover .b {
+  display: flex;
+}
+
+.b {
+  display: none;
+}
+
+.r {
+  background-color: black;
+  font-size: larger;
+  color: white;
+  padding: 10px;
+}
+
+.mf {
+  text-align: center;
+}
+
+.reg {
+  background-color: blue;
+}
+
+.fp {
+  text-align: center;
+}
