@@ -1,0 +1,16 @@
+{
+  "name": "Complaint Portal",
+  "short_name": "ComplaintPortal",
+  "description": "Register and track complaints easily",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0a1a",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
